@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Strongfit Perú | Gimnasio y Cross Funcional en Los Olivos</title>
+  <meta name="description" content="Strongfit Perú: 4 salas de musculación, sala de crossfuncional, baile fit, zumba, yoga, pilates y fight training en Los Olivos, Lima. Inscríbete hoy o escríbenos por WhatsApp.">
+  <meta name="theme-color" content="#070707">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Strongfit Perú | Desata la bestia que llevas dentro">
+  <meta property="og:description" content="4 salas de musculación, crossfuncional y más de 10 disciplinas en Los Olivos. Empieza hoy.">
+  <meta property="og:url" content="https://strongfitpe.ciriacodeveloper.com/">
+  <meta property="og:image" content="https://strongfitpe.ciriacodeveloper.com/assets/img/og-image.jpg">
+  <meta property="og:locale" content="es_PE">
+
+  <link rel="canonical" href="https://strongfitpe.ciriacodeveloper.com/">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/logo-strongfit.webp">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Strongfit Perú",
+    "image": "https://strongfitpe.ciriacodeveloper.com/assets/img/og-image.jpg",
+    "url": "https://strongfitpe.ciriacodeveloper.com/",
+    "telephone": "+51 919 471 476",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Las Palmeras 3928 (esquina con calle Campanillas)",
+      "addressLocality": "Los Olivos",
+      "addressRegion": "Lima",
+      "addressCountry": "PE"
+    },
+    "sameAs": [
+      "https://www.facebook.com/strongfitpe",
+      "https://www.instagram.com/strongfit.pe"
+    ]
+  }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">
+        <img src="assets/img/logo-head.webp" alt="" class="preloader__ghost">
+        <div class="preloader__fill" id="preloaderFill">
+          <img src="assets/img/logo-head.webp" alt="">
+        </div>
+      </div>
+      <div class="preloader__count"><span id="preloaderCount">0</span>%</div>
+      <div class="preloader__label">Cargando la bestia</div>
+    </div>
+    <div class="preloader__curtain preloader__curtain--top"></div>
+    <div class="preloader__curtain preloader__curtain--bottom"></div>
+  </div>
+
+  <!-- Cursor (solo desktop) -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"></div></div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__brand" aria-label="Strongfit Perú - inicio">
+        <img src="assets/img/logo-head.webp" alt="" width="46" height="35">
+        <span>STRONG<b>FIT</b></span>
+      </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#disciplinas">Disciplinas</a>
+        <a href="#por-que">Por qué nosotros</a>
+        <a href="#objetivo">Tu objetivo</a>
+        <a href="#planes">Planes</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="#" class="btn btn--ghost btn--sm js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información para inscribirme." data-magnetic>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <a href="#inscripcion" class="btn btn--primary btn--sm" data-magnetic><span>Inscríbete</span></a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Menú móvil">
+      <a href="#disciplinas"><i>01</i>Disciplinas</a>
+      <a href="#por-que"><i>02</i>Por qué nosotros</a>
+      <a href="#objetivo"><i>03</i>Tu objetivo</a>
+      <a href="#planes"><i>04</i>Planes</a>
+      <a href="#ubicacion"><i>05</i>Ubicación</a>
+      <a href="#inscripcion"><i>06</i>Inscríbete</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="#" class="btn btn--wa js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información para inscribirme.">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span>Escríbenos al 919 471 476</span>
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <canvas class="hero__embers" id="embers" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__bigword" aria-hidden="true" data-speed="-0.25">STRONG</div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="kicker hero__kicker">
+            <span class="pulse-dot"></span>
+            <span class="js-scramble" data-text="Los Olivos · Lima · Cross Funcional">Los Olivos · Lima · Cross Funcional</span>
+          </p>
+          <h1 class="hero__title">
+            <span class="line"><span class="line__in">Desata</span></span>
+            <span class="line"><span class="line__in">la <em class="text-fire">bestia</em></span></span>
+            <span class="line"><span class="line__in">que llevas</span></span>
+            <span class="line"><span class="line__in">dentro<span class="text-fire">.</span></span></span>
+          </h1>
+          <p class="hero__lead reveal" data-delay="1">
+            4 salas de musculación, sala de crossfuncional y más de 10 disciplinas en un solo lugar.
+            Entrena duro, entrena con propósito, entrena en <strong>Strongfit</strong>.
+          </p>
+          <div class="hero__actions reveal" data-delay="2">
+            <a href="#inscripcion" class="btn btn--primary btn--lg" data-magnetic>
+              <span>Quiero empezar</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="#" class="btn btn--wa btn--lg js-wa" data-wa-msg="Hola Strongfit 👋 Vi su página web y quiero información para empezar a entrenar." data-magnetic>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+              <span>Escríbenos</span>
+            </a>
+          </div>
+          <ul class="hero__proof reveal" data-delay="3">
+            <li><b><span data-count="14" data-suffix=" mil">0</span></b><small>seguidores en Facebook</small></li>
+            <li><b><span data-count="33" data-suffix=" mil">0</span></b><small>reacciones de la comunidad</small></li>
+            <li><b><span data-count="88" data-suffix="%">0</span></b><small>nos recomienda</small></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" id="heroVisual">
+          <div class="hero__ring" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs><path id="circlePath" d="M100,100 m-90,0 a90,90 0 1,1 180,0 a90,90 0 1,1 -180,0"/></defs>
+              <text><textPath href="#circlePath" textLength="560" lengthAdjust="spacing">STRONGFIT ✦ CROSS FUNCIONAL ✦ LOS OLIVOS ✦ ENTRENA DURO ✦ </textPath></text>
+            </svg>
+          </div>
+          <div class="hero__halo" aria-hidden="true"></div>
+          <img class="hero__logo" src="assets/img/logo-strongfit.webp" alt="Logo Strongfit Cross Funcional: gorila rugiendo" width="564" height="728">
+          <div class="hero__chip hero__chip--a" data-depth="30">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dumbbell"/></svg>
+            <span><b>4 salas</b> de musculación</span>
+          </div>
+          <div class="hero__chip hero__chip--b" data-depth="-24">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt"/></svg>
+            <span><b>+10</b> disciplinas</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#marquee" class="hero__scroll" aria-label="Bajar">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" id="marquee" aria-label="Disciplinas disponibles">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Musculación</span><i>✦</i><span>Crossfuncional</span><i>✦</i><span>Full Body</span><i>✦</i><span>Fight Training</span><i>✦</i><span>Baile Fit</span><i>✦</i><span>Afrofitdance</span><i>✦</i><span>Zumba</span><i>✦</i><span>Yoga</span><i>✦</i><span>Pilates</span><i>✦</i><span>Fit Fuerza Especial</span><i>✦</i><span>Ex Local</span><i>✦</i>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>Musculación</span><i>✦</i><span>Crossfuncional</span><i>✦</i><span>Full Body</span><i>✦</i><span>Fight Training</span><i>✦</i><span>Baile Fit</span><i>✦</i><span>Afrofitdance</span><i>✦</i><span>Zumba</span><i>✦</i><span>Yoga</span><i>✦</i><span>Pilates</span><i>✦</i><span>Fit Fuerza Especial</span><i>✦</i><span>Ex Local</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <b class="stat__num"><span data-count="4">0</span></b>
+          <span class="stat__label">Salas de musculación</span>
+          <p>Más espacio, más máquinas, menos esperas.</p>
+        </div>
+        <div class="stat reveal" data-delay="1">
+          <b class="stat__num"><span data-count="10" data-prefix="+">0</span></b>
+          <span class="stat__label">Disciplinas</span>
+          <p>De la fuerza al baile, de la pelea al yoga.</p>
+        </div>
+        <div class="stat reveal" data-delay="2">
+          <b class="stat__num"><span data-count="14" data-suffix="K">0</span></b>
+          <span class="stat__label">Comunidad</span>
+          <p>Personas que siguen el día a día de Strongfit.</p>
+        </div>
+        <div class="stat reveal" data-delay="3">
+          <b class="stat__num"><span data-count="1">0</span></b>
+          <span class="stat__label">Sala de crossfuncional</span>
+          <p>Un espacio exclusivo para el entrenamiento funcional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DISCIPLINAS ============ -->
+    <section class="section disciplines" id="disciplinas">
+      <div class="container">
+        <header class="section__head">
+          <p class="kicker reveal">Disciplinas</p>
+          <h2 class="section__title split">Elige cómo quieres <em class="text-fire">romperla</em></h2>
+          <p class="section__lead reveal">Fuerza, cardio, baile o equilibrio: aquí encuentras tu forma de entrenar, sin importar tu nivel.</p>
+        </header>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar disciplinas">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Todas</button>
+          <button class="filter" data-filter="fuerza" role="tab" aria-selected="false">Fuerza</button>
+          <button class="filter" data-filter="cardio" role="tab" aria-selected="false">Cardio y baile</button>
+          <button class="filter" data-filter="mente" role="tab" aria-selected="false">Cuerpo y mente</button>
+          <span class="filters__pill" aria-hidden="true"></span>
+        </div>
+
+        <div class="cards" id="cards">
+          <!-- Para usar fotos reales: coloca la imagen en assets/img/fotos/ con el nombre de data-img -->
+          <article class="card card--xl" data-cat="fuerza" data-img="assets/img/fotos/musculacion.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">01</span>
+            <span class="card__mark" aria-hidden="true">×4<small>salas</small></span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dumbbell"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Fuerza</span>
+              <h3>Musculación</h3>
+              <p>4 salas equipadas para que ganes masa muscular, fuerza y definición a tu ritmo.</p>
+            </div>
+          </article>
+          <article class="card card--tall" data-cat="fuerza" data-img="assets/img/fotos/crossfuncional.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">02</span>
+            <span class="card__mark" aria-hidden="true">CROSS</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-kettle"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Fuerza · Funcional</span>
+              <h3>Crossfuncional</h3>
+              <p>Sala exclusiva para entrenamientos de alta intensidad que trabajan todo el cuerpo.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="fuerza" data-img="assets/img/fotos/fight-training.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">03</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-glove"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Fuerza · Cardio</span>
+              <h3>Fight Training</h3>
+              <p>Golpes, combinaciones y cardio explosivo para descargar todo.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="fuerza" data-img="assets/img/fotos/full-body.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">04</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-body"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Fuerza</span>
+              <h3>Full Body</h3>
+              <p>Una sesión, todo el cuerpo. Ideal para quemar y tonificar.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="fuerza" data-img="assets/img/fotos/fit-fuerza.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">05</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Fuerza</span>
+              <h3>Fit Fuerza Especial</h3>
+              <p>Rutinas de fuerza diseñadas para llevarte al siguiente nivel.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="fuerza" data-img="assets/img/fotos/ex-local.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">06</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-target"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Tonificación</span>
+              <h3>Ex Local</h3>
+              <p>Ejercicio localizado para tonificar y moldear zonas específicas.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="cardio" data-img="assets/img/fotos/baile-fit.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">07</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Cardio · Baile</span>
+              <h3>Baile Fit</h3>
+              <p>Quema calorías bailando, sin darte cuenta de que estás entrenando.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="cardio" data-img="assets/img/fotos/afrofitdance.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">08</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fire"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Cardio · Baile</span>
+              <h3>Afrofitdance</h3>
+              <p>Ritmos afro con energía pura para sudar y disfrutar.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="cardio" data-img="assets/img/fotos/zumba.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">09</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Cardio · Baile</span>
+              <h3>Zumba</h3>
+              <p>La fiesta más saludable de Los Olivos. Cardio con mucha actitud.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="mente" data-img="assets/img/fotos/yoga.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">10</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lotus"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Cuerpo y mente</span>
+              <h3>Yoga</h3>
+              <p>Flexibilidad, respiración y equilibrio para cuerpo y mente.</p>
+            </div>
+          </article>
+          <article class="card" data-cat="mente" data-img="assets/img/fotos/pilates.jpg" data-tilt>
+            <div class="card__media"></div>
+            <div class="card__glow"></div>
+            <span class="card__num">11</span>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-core"/></svg>
+            <div class="card__body">
+              <span class="card__tag">Cuerpo y mente</span>
+              <h3>Pilates</h3>
+              <p>Core fuerte, postura correcta y control total de tu cuerpo.</p>
+            </div>
+          </article>
+          <a href="#objetivo" class="card card--cta" data-cat="always" data-tilt>
+            <div>
+              <h3>¿No sabes cuál elegir?</h3>
+              <p>Cuéntanos tu objetivo y te recomendamos el combo ideal.</p>
+            </div>
+            <span class="card__arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUÉ ============ -->
+    <section class="section why" id="por-que">
+      <div class="container why__inner">
+        <div class="why__sticky">
+          <p class="kicker reveal">Por qué Strongfit</p>
+          <h2 class="section__title split">No es un gimnasio más. Es tu <em class="text-fire">manada</em>.</h2>
+          <div class="why__meter" aria-hidden="true">
+            <span class="why__meter-num" id="whyNum">01</span>
+            <span class="why__meter-bar"><i id="whyBar"></i></span>
+            <span class="why__meter-total">05</span>
+          </div>
+          <img class="why__logo" src="assets/img/logo-head.webp" alt="" aria-hidden="true">
+        </div>
+        <ol class="why__list" id="whyList">
+          <li class="why__item">
+            <span class="why__idx">01</span>
+            <h3>4 salas de musculación</h3>
+            <p>Espacio de sobra para que entrenes sin hacer cola. Más zonas, más equipos y la libertad de armar tu rutina a tu manera.</p>
+          </li>
+          <li class="why__item">
+            <span class="why__idx">02</span>
+            <h3>Sala de crossfuncional exclusiva</h3>
+            <p>Un área dedicada al entrenamiento funcional de alta intensidad: fuerza, resistencia y explosividad en cada sesión.</p>
+          </li>
+          <li class="why__item">
+            <span class="why__idx">03</span>
+            <h3>Más de 10 disciplinas</h3>
+            <p>Musculación, crossfuncional, fight training, baile fit, zumba, yoga, pilates y más. Nunca te vas a aburrir.</p>
+          </li>
+          <li class="why__item">
+            <span class="why__idx">04</span>
+            <h3>Una comunidad que empuja</h3>
+            <p>Más de 14 mil personas siguen a Strongfit. Aquí la energía del grupo te motiva a dar una repetición más.</p>
+          </li>
+          <li class="why__item">
+            <span class="why__idx">05</span>
+            <h3>En el corazón de Los Olivos</h3>
+            <p>Av. Las Palmeras 3928, esquina con calle Campanillas. Fácil de llegar, imposible de olvidar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FRASE GIGANTE ============ -->
+    <section class="bigtext" aria-label="No es magia, es Strongfit">
+      <div class="bigtext__row" data-hscroll="-1"><span>No es magia</span><span class="outline">No es magia</span><span>No es magia</span><span class="outline">No es magia</span></div>
+      <div class="bigtext__row bigtext__row--fire" data-hscroll="1"><span>Es Strongfit</span><span class="outline">Es Strongfit</span><span>Es Strongfit</span><span class="outline">Es Strongfit</span></div>
+    </section>
+
+    <!-- ============ QUIZ OBJETIVO ============ -->
+    <section class="section quiz" id="objetivo">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="kicker reveal">Encuentra tu entrenamiento</p>
+          <h2 class="section__title split">¿Cuál es tu <em class="text-fire">objetivo</em>?</h2>
+          <p class="section__lead reveal">Elige una opción y te mostramos las disciplinas ideales para ti.</p>
+        </header>
+
+        <div class="quiz__options reveal" role="radiogroup" aria-label="Objetivo">
+          <button class="goal" data-goal="peso" role="radio" aria-checked="false">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fire"/></svg>
+            <b>Bajar de peso</b><small>Quemar grasa</small>
+          </button>
+          <button class="goal" data-goal="musculo" role="radio" aria-checked="false">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dumbbell"/></svg>
+            <b>Ganar músculo</b><small>Volumen y fuerza</small>
+          </button>
+          <button class="goal" data-goal="tonificar" role="radio" aria-checked="false">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-target"/></svg>
+            <b>Tonificar</b><small>Definir y moldear</small>
+          </button>
+          <button class="goal" data-goal="rendimiento" role="radio" aria-checked="false">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt"/></svg>
+            <b>Rendimiento</b><small>Resistencia y potencia</small>
+          </button>
+          <button class="goal" data-goal="bienestar" role="radio" aria-checked="false">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lotus"/></svg>
+            <b>Bienestar</b><small>Flexibilidad y estrés</small>
+          </button>
+        </div>
+
+        <div class="quiz__result" id="quizResult" aria-live="polite">
+          <div class="quiz__empty">
+            <img src="assets/img/logo-head.webp" alt="" aria-hidden="true">
+            <p>Selecciona tu objetivo para ver tu recomendación</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLANES ============ -->
+    <section class="section plans" id="planes">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="kicker reveal">Planes</p>
+          <h2 class="section__title split">Invierte en tu <em class="text-fire">mejor versión</em></h2>
+          <p class="section__lead reveal">Elige tu plan y pídenos la promoción vigente por WhatsApp. Te respondemos al toque.</p>
+        </header>
+
+        <!-- EDITAR: reemplaza los textos de precio y beneficios por los reales del gimnasio -->
+        <div class="plans__grid">
+          <article class="plan reveal" data-tilt>
+            <div class="plan__glow"></div>
+            <span class="plan__name">Mensual</span>
+            <p class="plan__price"><small>Ideal para</small> empezar</p>
+            <ul class="plan__list">
+              <li>Acceso a salas de musculación</li>
+              <li>Sala de crossfuncional</li>
+              <li>Clases grupales</li>
+              <li>Asesoría para empezar</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información del plan MENSUAL y la promo vigente." data-magnetic><span>Consultar precio</span></a>
+          </article>
+          <article class="plan plan--featured reveal" data-delay="1" data-tilt>
+            <div class="plan__glow"></div>
+            <span class="plan__badge">Recomendado</span>
+            <span class="plan__name">Trimestral</span>
+            <p class="plan__price"><small>Ideal para</small> ver resultados</p>
+            <ul class="plan__list">
+              <li>Todo lo del plan mensual</li>
+              <li>Tiempo real para transformar tu cuerpo</li>
+              <li>Mejor precio por mes</li>
+              <li>Seguimiento de tu progreso</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--block js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información del plan TRIMESTRAL y la promo vigente." data-magnetic><span>Quiero este plan</span></a>
+          </article>
+          <article class="plan reveal" data-delay="2" data-tilt>
+            <div class="plan__glow"></div>
+            <span class="plan__name">Anual</span>
+            <p class="plan__price"><small>Ideal para</small> un cambio de vida</p>
+            <ul class="plan__list">
+              <li>Todo lo del plan trimestral</li>
+              <li>El menor costo por mes</li>
+              <li>Un año entero de progreso</li>
+              <li>Compromiso total contigo</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información del plan ANUAL y la promo vigente." data-magnetic><span>Consultar precio</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band">
+      <div class="cta-band__bg" aria-hidden="true"></div>
+      <div class="container cta-band__inner">
+        <h2 class="split">Tu cuerpo puede.<br>Es tu mente la que tienes que <em>convencer</em>.</h2>
+        <div class="cta-band__actions reveal">
+          <a href="#inscripcion" class="btn btn--dark btn--lg" data-magnetic><span>Empieza hoy</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMULARIO ============ -->
+    <section class="section signup" id="inscripcion">
+      <div class="container signup__inner">
+        <div class="signup__copy">
+          <p class="kicker reveal">Inscripción</p>
+          <h2 class="section__title split">Da el primer paso <em class="text-fire">hoy</em></h2>
+          <p class="section__lead reveal">Déjanos tus datos y un asesor de Strongfit te escribe por WhatsApp con la información y la promo del momento.</p>
+          <ul class="checks">
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Respuesta rápida por WhatsApp</li>
+            <li class="reveal" data-delay="1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Te orientamos según tu objetivo</li>
+            <li class="reveal" data-delay="2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Sin compromiso</li>
+          </ul>
+          <div class="signup__alt reveal" data-delay="3">
+            <span>¿Prefieres hablar ya?</span>
+            <a href="#" class="link-wa js-wa" data-wa-msg="Hola Strongfit 👋 Quiero inscribirme.">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> 919 471 476
+            </a>
+          </div>
+        </div>
+
+        <div class="form-wrap reveal" data-delay="1">
+          <form class="form" id="leadForm" novalidate>
+            <div class="form__step" id="formFields">
+              <h3 class="form__title">Quiero entrenar en Strongfit</h3>
+              <div class="field">
+                <input type="text" id="f-nombre" name="nombre" autocomplete="name" placeholder=" " required minlength="2">
+                <label for="f-nombre">Nombre y apellido</label>
+                <span class="field__err">Ingresa tu nombre</span>
+              </div>
+              <div class="field">
+                <input type="tel" id="f-cel" name="celular" autocomplete="tel" inputmode="numeric" placeholder=" " required pattern="9[0-9]{8}" maxlength="11">
+                <label for="f-cel">Celular (WhatsApp)</label>
+                <span class="field__err">Ingresa un celular válido de 9 dígitos (ej. 987654321)</span>
+              </div>
+              <div class="field field--select">
+                <select id="f-objetivo" name="objetivo" required>
+                  <option value="" disabled selected hidden></option>
+                  <option>Bajar de peso</option>
+                  <option>Ganar músculo</option>
+                  <option>Tonificar</option>
+                  <option>Mejorar rendimiento</option>
+                  <option>Bienestar y flexibilidad</option>
+                </select>
+                <label for="f-objetivo">¿Cuál es tu objetivo?</label>
+                <span class="field__err">Elige tu objetivo</span>
+              </div>
+              <div class="field field--select">
+                <select id="f-disciplina" name="disciplina">
+                  <option value="" selected>Aún no sé / quiero asesoría</option>
+                  <option>Musculación</option>
+                  <option>Crossfuncional</option>
+                  <option>Full Body</option>
+                  <option>Fight Training</option>
+                  <option>Fit Fuerza Especial</option>
+                  <option>Ex Local</option>
+                  <option>Baile Fit</option>
+                  <option>Afrofitdance</option>
+                  <option>Zumba</option>
+                  <option>Yoga</option>
+                  <option>Pilates</option>
+                </select>
+                <label for="f-disciplina" class="is-fixed">Disciplina de interés</label>
+              </div>
+              <fieldset class="chips">
+                <legend>¿En qué horario prefieres entrenar?</legend>
+                <label class="chip"><input type="radio" name="horario" value="Mañana"><span>☀️ Mañana</span></label>
+                <label class="chip"><input type="radio" name="horario" value="Tarde"><span>🌤️ Tarde</span></label>
+                <label class="chip"><input type="radio" name="horario" value="Noche"><span>🌙 Noche</span></label>
+              </fieldset>
+              <button type="submit" class="btn btn--primary btn--lg btn--block form__submit" data-magnetic>
+                <span>Quiero mi información</span>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+              <p class="form__legal">Al enviar aceptas que Strongfit te contacte por WhatsApp. No compartimos tus datos.</p>
+            </div>
+
+            <div class="form__success" id="formSuccess" aria-live="polite" hidden>
+              <div class="success__icon"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+              <h3>¡Bienvenido a la manada, <span id="successName"></span>!</h3>
+              <p>Estamos abriendo WhatsApp con tus datos para que un asesor te atienda de inmediato.</p>
+              <a href="#" class="btn btn--wa btn--lg" id="successWa">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+                <span>Abrir WhatsApp</span>
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <header class="section__head">
+          <p class="kicker reveal">Preguntas frecuentes</p>
+          <h2 class="section__title split">Resolvemos tus <em class="text-fire">dudas</em></h2>
+          <p class="section__lead reveal">¿Tienes otra pregunta? Escríbenos y te respondemos.</p>
+          <a href="#" class="btn btn--ghost reveal js-wa" data-wa-msg="Hola Strongfit 👋 Tengo una consulta:" data-magnetic>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Hacer una pregunta</span>
+          </a>
+        </header>
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>¿Necesito experiencia para empezar?<i></i></summary>
+            <div class="faq__a"><p>No. Tenemos opciones para todos los niveles: si recién empiezas te orientamos para que entrenes de forma segura y avances a tu ritmo.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Qué disciplinas ofrecen?<i></i></summary>
+            <div class="faq__a"><p>Musculación (4 salas), crossfuncional, full body, fight training, fit fuerza especial, ex local, baile fit, afrofitdance, zumba, yoga y pilates.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cuánto cuesta la membresía?<i></i></summary>
+            <div class="faq__a"><p>Tenemos planes mensual, trimestral y anual, y promociones que cambian según la temporada. Escríbenos por WhatsApp y te enviamos los precios vigentes.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Dónde están ubicados?<i></i></summary>
+            <div class="faq__a"><p>En Av. Las Palmeras 3928, Los Olivos, en la esquina con calle Campanillas, Lima.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cómo me inscribo?<i></i></summary>
+            <div class="faq__a"><p>Llena el formulario de esta página o escríbenos al WhatsApp 919 471 476. También puedes acercarte directamente a nuestra sede.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="section location" id="ubicacion">
+      <div class="container location__inner">
+        <div class="location__card reveal">
+          <p class="kicker">Visítanos</p>
+          <h2 class="section__title split">Te esperamos en <em class="text-fire">Los Olivos</em></h2>
+          <ul class="info">
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+              <div><b>Dirección</b><span>Av. Las Palmeras 3928, Los Olivos<br>(esquina con calle Campanillas), Lima</span></div>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div><b>Teléfono / WhatsApp</b><a href="tel:+51919471476">919 471 476</a></div>
+            </li>
+            <li>
+              <!-- EDITAR: coloca aquí el horario real del gimnasio -->
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg>
+              <div><b>Horario</b><span>Escríbenos por WhatsApp y te enviamos los horarios de cada clase</span></div>
+            </li>
+          </ul>
+          <div class="location__actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Las+Palmeras+3928+Los+Olivos+Lima+Peru" target="_blank" rel="noopener" class="btn btn--primary" data-magnetic>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><span>Cómo llegar</span>
+            </a>
+            <a href="#" class="btn btn--wa js-wa" data-wa-msg="Hola Strongfit 👋 Quiero visitar el gimnasio, ¿me pueden dar información?" data-magnetic>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div class="location__map reveal" data-delay="1">
+          <iframe title="Mapa de Strongfit Perú en Los Olivos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Av.+Las+Palmeras+3928,+Los+Olivos,+Lima,+Peru&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__big" aria-hidden="true">STRONGFIT</div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo-strongfit.webp" alt="Strongfit Cross Funcional" width="140" height="181" loading="lazy">
+        <p>Gimnasio y cross funcional en Los Olivos, Lima. Fuerza, disciplina y actitud.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Explora</h4>
+        <a href="#disciplinas">Disciplinas</a>
+        <a href="#por-que">Por qué nosotros</a>
+        <a href="#planes">Planes</a>
+        <a href="#inscripcion">Inscripción</a>
+        <a href="#faq">Preguntas frecuentes</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="tel:+51919471476">919 471 476</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Av.+Las+Palmeras+3928+Los+Olivos+Lima+Peru" target="_blank" rel="noopener">Av. Las Palmeras 3928, Los Olivos</a>
+      </div>
+      <div class="footer__col">
+        <h4>Síguenos</h4>
+        <div class="socials">
+          <a href="https://www.facebook.com/strongfitpe" target="_blank" rel="noopener" aria-label="Facebook" data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/strongfit.pe" target="_blank" rel="noopener" aria-label="Instagram" data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="#" class="js-wa" data-wa-msg="Hola Strongfit 👋" aria-label="WhatsApp" data-magnetic><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Strongfit Perú. Todos los derechos reservados.</span>
+      <a href="#inicio" class="to-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOTANTE ============ -->
+  <div class="wa-float" id="waFloat">
+    <div class="wa-float__bubble" id="waBubble">
+      <button class="wa-float__close" id="waClose" aria-label="Cerrar">×</button>
+      <img src="assets/img/logo-head.webp" alt="" aria-hidden="true">
+      <p><b>Strongfit Perú</b>¿Listo para empezar? 💪 Escríbenos y te pasamos la promo del mes.</p>
+    </div>
+    <a href="#" class="wa-float__btn js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información para inscribirme." aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+    </a>
+  </div>
+
+  <!-- Barra fija móvil -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="#" class="js-wa" data-wa-msg="Hola Strongfit 👋 Quiero información para inscribirme.">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+    </a>
+    <a href="#inscripcion" class="is-primary">Inscríbete</a>
+  </div>
+
+  <!-- ============ ICONOS SVG ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01Zm-7.01 15.24h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.24 8.22Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.02 2.57.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></g></symbol>
+    <symbol id="i-kettle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 9.2V7a3.5 3.5 0 0 1 7 0v2.2"/><path d="M12 8.5a6.5 6.5 0 0 1 6.5 6.5c0 2-.9 3.8-2.3 5H7.8a6.48 6.48 0 0 1-2.3-5A6.5 6.5 0 0 1 12 8.5Z"/></g></symbol>
+    <symbol id="i-glove" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h9v-3.5c2-1.2 3-3.3 3-5.5V8.5A4.5 4.5 0 0 0 14.5 4H10a5 5 0 0 0-5 5v3.2c0 2.2 1 4 2 5.3V21Z"/><path d="M5 12c1.5 0 3 .6 3 2.5M11 9h5"/></g></symbol>
+    <symbol id="i-body" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M4 8.5l8 1.5 8-1.5M12 10v5M12 15l-3.5 6M12 15l3.5 6"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12l1-8Z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></g></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 22c4 0 7-2.8 7-7 0-3.5-2.3-6.2-4-8-.3 2-1.3 3.4-2.5 4 0-3.5-1.5-6.5-4.5-9 .3 3.5-1.5 5.8-3 7.6C3.8 11 5 13 5 15c0 4.2 3 7 7 7Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20.5s-8-4.7-8-11a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 6.3-8 11-8 11Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 12h4l1.5-2.5 2.5 5 1.5-2.5h7.5"/></symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 19c-2.5-1.5-4-4-4-7s1.5-5.5 4-7c2.5 1.5 4 4 4 7s-1.5 5.5-4 7Z"/><path d="M12 19c-4 0-8-2-9.5-6 2.5-.5 4.5 0 5.8 1M12 19c4 0 8-2 9.5-6-2.5-.5-4.5 0-5.8 1"/></g></symbol>
+    <symbol id="i-core" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 9h8M7.5 12h9M8 15h8"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.5l1.8 4.5-2.3 1.5a11 11 0 0 0 6.5 6.5l1.5-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></g></symbol>
+  </svg>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
